@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: white;
+  color: black;
+  line-height: 1.6;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease-in;
+  position: relative;
+}
+
+a:hover {
+  color: #888;
+}
+
+a:visited {
+  color: #0ea33a;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: black;
+}
+.subtitle {
+  font-size: 1.2em;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 40px;
+  color: black;
+}
+h2 {
+  font-size: 1.8em;
+  font-weight: 500;
+  margin: 30px 0 15px;
+  color: black;
+}
+h3 {
+  font-size: 1.4em;
+  font-weight: 500;
+  margin: 20px 0 10px;
+  color: black;
+}
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+li:before {
+  content: "~";
+  position: absolute;
+  left: 0;
+  color: black;
+}
+.year {
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: 300;
+  margin-top: 50px;
+  color: #666;
+}
+.warning {
+  background: #f8f8f8;
+  padding: 15px;
+  border-left: 4px solid #ddd;
+  margin: 20px 0;
+}
